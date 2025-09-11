@@ -46,7 +46,7 @@ Araba Kiralama Mikroservis Projesi, araçları kiralayan kullanıcıların bilgi
 
  - Swagger
 
- - Api Gateway
+ - API Gateway
 
 
 ## Kurulum
@@ -145,7 +145,7 @@ server.port=8084
 
 ```
 
-Api Gateway
+API Gateway
 ```bash
 
 server.port=8080
@@ -160,7 +160,7 @@ springdoc.api-docs.path=/api-docs
 
 ```
 ## 
-Api Gateway Servisine resilience4j  / actuator ayarları için 
+API Gateway Servisine resilience4j  / actuator ayarları için 
 ```bash
 resilience4j.circuitbreaker.configs.default.registerHealthIndicator=true
 
@@ -190,7 +190,7 @@ management.endpoints.health.show-details=always
 ```
 
 
-## APİ Gateway den diğer servislere açılır liste ile erişmek için 
+## API Gateway den diğer servislere açılır liste ile erişmek için 
 ```bash
 springdoc.swagger-ui.urls[0].name=Car Service
 springdoc.swagger-ui.urls[0].url=http://localhost:8081/v3/api-docs
@@ -251,7 +251,7 @@ The Car Rental Microservices Project is a Spring Boot microservices application 
 
  - Swagger
 
- - Api Gateway
+ - API Gateway
 
 
 ## Setup
@@ -350,7 +350,7 @@ server.port=8084
 
 ```
 
-Api Gateway
+API Gateway
 ```bash
 
 server.port=8080
